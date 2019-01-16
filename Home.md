@@ -4,4 +4,4 @@ This is a guide for using the code we have created for multiplexed sorting bead 
 
 1. The first thing you need to do to implement this code is to acquire a time-lapse dataset of particles and to use your favorite particle tracking software to create a set of trajectories, or tracks. We implement particle tracking software written by Maria Kilfoil and colleagues (Ref) for MATLAB, based on algorithms written by John Crocker and David Grier in the IDL language (ref)
 
-2. Once you have your tracks 
+2. Once you have your tracks, the scripts in this package will measure flow-extension displacements and calculate the rate of bead loss for various sub-populations of beads
