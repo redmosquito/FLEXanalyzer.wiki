@@ -3,6 +3,7 @@ Welcome to the flow-extension-proteolysis wiki!
 This is a guide for using the code we have created for multiplexed single molecule experiments. This wiki will show you how to sort tethered bead trajectories based on their mobilities. This is designed for a tethered particle motion based implementation of flow-extension. In particular this code will allow you to analyze both the inherent tethered particle motion of your beads as well as kinetics of enzyme-dependent, or pure force-dependent, release of those beads. These scripts were written to analyze data where the tethered particles are Data should be a acquired such
 
 Requirements: MATLAB (with 'Statistics' and 'Curve Fitting' toolboxes)
+
 Other useful software: FIJI (For manual inspection of movies and images)
 
 1.   The first thing you need to do to implement this code is to acquire a time-lapse dataset of particles and to use your favorite particle tracking software to create a set of trajectories, or tracks. 
@@ -14,7 +15,7 @@ Other useful software: FIJI (For manual inspection of movies and images)
 
 3.   Your sorted trajectories can then be used to do you science! We have written code to analyze kinetic curves for performing enzymology with hydrolytic enzymes (like endonuclease or proteases) using so-called "bead loss assays." This script (particlecounuer_complete_ver.m) individually analyzes the previously identified sub-populations of beads and calculates the fraction of beads remaining over time (akin to a survival curve).^^
 
-4. Once the bead loss curves have been defined, the rates of hydrolysis (that is, rate of proteolysis) can be calculated in MATLAB by fitting to either a single or double exponential (particlecounter_likeaglove.m).##
+4. Once the bead loss curves have been defined, the rates of hydrolysis (that is, rate of proteolysis) can be calculated in MATLAB by fitting to either a single or double exponential (particlecounter_likeaglove.m).++
 
 Footnotes
 
@@ -22,4 +23,4 @@ Footnotes
 
 ^^  = Additionally, we have implemented a procedure to identify the start of bead loss in an unbiased manner (track_analysis_startloss.m, which cannot be applied to curves such as negative controls).
 
-## = Alternatively, the data can be saved as a .csv file and fitting can be done with software of your choice (which would not require the 'curve fitting' toolbox) 
+++ = Alternatively, the data can be saved as a .csv file and fitting can be done with software of your choice (which would not require the 'curve fitting' toolbox) 
