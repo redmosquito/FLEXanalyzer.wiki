@@ -13,9 +13,13 @@ Other useful software: FIJI (For manual inspection of movies and images)
      For many of you, this level of analysis might be sufficient for characterizing your data, however if you wish to perform subsequent kinetic analysis of the sorted trajectories, proceed to 'step 3'
 
 3.   Your sorted trajectories can then be used to do you science! We have written code to analyze kinetic curves for performing enzymology with hydrolytic enzymes (like endonuclease or proteases) using so-called "bead loss assays." This script (particlecounuer_complete_ver.m) individually analyzes the previously identified sub-populations of beads and calculates the fraction of beads remaining over time (akin to a survival curve).**
-     Once the bead loss curves have been defined, the rates of hydrolysis (that is, rate of proteolysis) can be calculated in MATLAB by fitting to either a single or double exponential (particlecounter_likeaglove.m).***
+
+4. Once the bead loss curves have been defined, the rates of hydrolysis (that is, rate of proteolysis) can be calculated in MATLAB by fitting to either a single or double exponential (particlecounter_likeaglove.m).***
 
 Footnotes
+
 *   = a close approximation can be determined from averaging position data in the intervals above (which would not require the 'statistics' toolbox).
+
 **  = Additionally, we have implemented a procedure to identify the start of bead loss in an unbiased manner (track_analysis_startloss.m, which cannot be applied to curves such as negative controls).
+
 *** = Alternatively, the data can be saved as a .csv file and fitting can be done with software of your choice (which would not require the 'curve fitting' toolbox) 
