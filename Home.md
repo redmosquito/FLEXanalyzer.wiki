@@ -18,7 +18,7 @@ Other useful software: FIJI (For manual inspection of movies and images)
 
 Footnotes
 
-*   = a close approximation can be determined from averaging position data in the intervals above (which would not require the 'statistics' toolbox).
+ *   = a close approximation can be determined from averaging position data in the intervals above (which would not require the 'statistics' toolbox).
 
 **  = Additionally, we have implemented a procedure to identify the start of bead loss in an unbiased manner (track_analysis_startloss.m, which cannot be applied to curves such as negative controls).
 
