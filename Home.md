@@ -1,6 +1,6 @@
 Welcome to the flow-extension-proteolysis wiki!
 
-This is a guide for using the code we have created for multiplexed single molecule experiments. This wiki will show you how to sort tethered bead trajectories based on their mobilities. This is designed for a tethered particle motion based implementation of flow-extension. In particular this code will allow you to analyze both the inherent tethered particle motion of your beads as well as kinetics of enzyme-dependent, or pure force-dependent, release of those beads. These scripts were written to analyze data where the tethered particles are Data should be a acquired such
+This is a guide for using the code we have created for multiplexed single molecule experiments. This wiki will show you how to sort tethered bead trajectories based on their mobilities. This is designed for a tethered particle motion based implementation of flow-extension. In particular this code will allow you to analyze both the inherent tethered particle motion of your beads as well as kinetics of enzyme-dependent, or pure force-dependent, release of those beads. These scripts were written to analyze data where the tethered particles extend in the negative x-direction.
 
 Requirements: MATLAB (with 'Statistics' and 'Curve Fitting' toolboxes)
 
